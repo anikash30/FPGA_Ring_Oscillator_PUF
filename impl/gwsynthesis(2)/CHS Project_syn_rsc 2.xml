@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="puf_top" Register="29" Alu="23" Lut="10" T_Register="65(29)" T_Alu="23(23)" T_Lut="127(10)">
+ <SubModule name="ro_puf_inst" T_Lut="18(0)">
+  <SubModule name="ro_instances[0].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[1].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[2].ro_inst" Lut="6" T_Lut="6(6)"/>
+ </SubModule>
+ <SubModule name="uart_tx_inst" Register="36" Lut="99" T_Register="36(36)" T_Lut="99(99)"/>
+</Module>

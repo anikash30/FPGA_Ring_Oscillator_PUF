@@ -1,0 +1,37 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/frequency_counter.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/puf_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/ring_oscillator.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/ro_puf.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/uart_rx.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/src/uart_tx.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/TheStreak/iCloudDrive/Documents/MS in IoT/Sem 2/Computer Hardware Security/Project/Files/CHS Project/impl/temp/rtl_parser.result",
+ "Top" : "puf_top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="puf_top" Register="30" Alu="23" Lut="15" T_Register="30(30)" T_Alu="23(23)" T_Lut="111(15)">
+ <SubModule name="ro_puf_inst" T_Lut="96(0)">
+  <SubModule name="ro_instances[0].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[1].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[2].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[3].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[4].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[5].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[6].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[7].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[8].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[9].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[10].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[11].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[12].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[13].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[14].ro_inst" Lut="6" T_Lut="6(6)"/>
+  <SubModule name="ro_instances[15].ro_inst" Lut="6" T_Lut="6(6)"/>
+ </SubModule>
+</Module>
